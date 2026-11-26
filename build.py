@@ -839,6 +839,22 @@ Data da assinatura: 02/06/2026
 Prestação de Contas: Em até 30 dias após a vigência'''},
             ],
         },
+        {
+            "titulo": "Manutenção do Ponto de Cultura Quintal das Pretas",
+            "status": "inicio",
+            "financiamento": "Município de Matozinhos — Termo de Fomento EP 02/2026",
+            "extratos": [
+                {"titulo": "Extrato — Termo de Fomento nº EP. 02/2026",
+                 "texto": '''DECORRENTE DE PROCESSO DE EXCEÇÃO DE CHAMAMENTO PÚBLICO Nº EP 02, DA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, TURISMO E LAZER, que resultou na publicação do EXTRATO DE JUSTIFICATIVA DE EXCEÇÃO DE CHAMAMENTO PÚBLICO DE CHAMAMENTO PÚBLICO (fundamentado art. 29, da Lei Federal nº 13.019/14 e Decreto Municipal nº 3.006/16).
+Fundamento legal para publicação do extrato: Art.41 §1º do Decreto 3006/2016.
+Objeto: Constitui o Termo de Fomento nº 02/2026 apoio na execução do Plano de Trabalho “Manutenção do Ponto de Cultura Quintal das Pretas”.
+Parceria - Município de Matozinhos, com interveniência Secretaria Municipal de Cultura, Esporte, Turismo e Lazer, representada pelo Secretário Municipal Walice Carvalho dos Santos e a Associação Quintal das Pretas, CNPJ 05.769.374/0001-90, representada por sua Presidente, Sra. Giovane Ferreira da Cruz.
+Valor total: R$ 40.000,00 (quarenta mil reais)
+Prazo de vigência: 31 de dezembro de 2026
+Data da assinatura: 20/05/2026
+Prestação de Contas: Em até 30 dias após a vigência'''},
+            ],
+        },
     ]
 
     def tags_html(p):
