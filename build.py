@@ -99,7 +99,7 @@ def layout(titulo, descricao, ativo, conteudo):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20260827-noticias-v7" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261126" />
 </head>
 <body>
   <a href="#conteudo" class="sr-only">Pular para o conteúdo</a>
@@ -171,7 +171,7 @@ def layout(titulo, descricao, ativo, conteudo):
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20260827-noticias-v7"></script>
+  <script src="assets/js/main.js?v=20261126"></script>
 </body>
 </html>
 """
@@ -203,11 +203,9 @@ def page_home():
     <section class="home-hero">
       <div class="container">
         <p class="kicker">Matozinhos · Minas Gerais</p>
-        <h1>Onde a ancestralidade vira chão, roda e arte</h1>
-        <p>Somos chão de terra batida, axé e palco. Em Matozinhos, o Quintal das Pretas
-        mantém viva a memória afro-brasileira pela arte, pela educação e pela ancestralidade,
-        fazendo de cada cena, cada tambor e cada encontro um ato de pertencimento, acolhimento
-        e transformação.</p>
+        <h1>Onde a ancestralidade vira arte</h1>
+        <p>O Quintal das Pretas mantém viva a memória afro-brasileira pela arte, pela educação e pela ancestralidade,
+        fazendo de cada cena, cada tambor e cada encontro um ato de pertencimento, acolhimento e transformação.</p>
         <div class="hero-ctas">
           <a class="btn btn-primario" href="projetos.html">Conheça os projetos</a>
           <a class="btn btn-secundario" href="apoie.html">Apoie o Quintal</a>
@@ -217,12 +215,12 @@ def page_home():
 
     <section class="secao linho">
       <div class="container">
-        <span class="olho">Bem-vinde ao quintal</span>
-        <h2 class="secao-titulo">Um terreiro de cultura e acolhimento</h2>
-        <p class="secao-intro">Mais que um espaço, o Quintal das Pretas é ponto de encontro:
-        lugar de roda, de escuta e de criação onde artistas, mestres da cultura popular e a
-        comunidade se reúnem. Aqui a arte e a educação caminham juntas, fortalecendo a memória,
-        a identidade afro-brasileira e os laços que sustentam o nosso território.</p>
+        <span class="olho">Bem-vindo ao quintal</span>
+        <h2 class="secao-titulo">Um quintal de cultura e acolhimento</h2>
+        <p class="secao-intro">Espaço de criação, formação e promoção da cultura, dedicado ao fortalecimento das artes,
+          da economia criativa e da valorização da identidade afro-brasileira. Desenvolve oficinas, espetáculos, ações literárias, 
+          musicais e de empreendedorismo, promovendo o acesso à cultura, a inclusão social e o protagonismo de mulheres, crianças, 
+          jovens e comunidades locais.</p>
         <div class="grid grid-3">
 {cards}
         </div>
@@ -796,8 +794,7 @@ O objeto do presente Termo de Fomento nº 994283, Emenda nº43340006 destinada p
 Parceria - Ministério da Cultura/Secretária de Cidadania e Diversidade Cultural, representada pela Secretária de Cidadania e Diversidade Cultural, Sra. Márcia Helena Gonçalves e Associação Quintal das Pretas, CNPJ 05.769.374/0001-90, representada por sua Presidente, Sra. Giovane Ferreira da Cruz.
 Valor total: R$ 300.000,00 (trezentos mil reais)
 Prazo de vigência: 12 meses (prazo prorrogado para 10/06/2027)
-Data da assinatura: 18/05/2026
-Prestação de Contas: Em até 90 dias após a vigência'''},
+Data da assinatura: 18/05/2026'''},
             ],
         },
         {
