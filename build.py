@@ -794,7 +794,8 @@ O objeto do presente Termo de Fomento nº 994283, Emenda nº43340006 destinada p
 Parceria - Ministério da Cultura/Secretária de Cidadania e Diversidade Cultural, representada pela Secretária de Cidadania e Diversidade Cultural, Sra. Márcia Helena Gonçalves e Associação Quintal das Pretas, CNPJ 05.769.374/0001-90, representada por sua Presidente, Sra. Giovane Ferreira da Cruz.
 Valor total: R$ 300.000,00 (trezentos mil reais)
 Prazo de vigência: 12 meses (prazo prorrogado para 10/06/2027)
-Data da assinatura: 18/05/2026'''},
+Data da assinatura: 18/05/2026
+Prestação de Contas: Em até 90 dias após a vigência'''},
             ],
         },
         {
