@@ -1,5 +1,41 @@
 [
   {
+    "id": "arte-da-terra-edital-pj",
+    "data": "2026-12-12",
+    "titulo": "Arte da Terra abre editais para contratação de pessoas jurídicas",
+    "imagem": "assets/img/noticias/arte-da-terra-edital-pj.jpg",
+    "resumo": "O Quintal das Pretas seleciona PJs para a equipe de acompanhamento e para as oficinas de artes visuais e teatro do projeto Arte da Terra. As propostas podem ser enviadas por 16 dias corridos.",
+    "conteudo": [
+      "A Associação Quintal das Pretas está com oportunidades abertas para contratação de pessoas jurídicas (PJ) para prestação de serviços no projeto “Arte da Terra – Formação Artística no Quintal das Pretas: Oficinas Formativas e Ações de Mediação Cultural nas Linguagens de Artes Visuais e Teatro”.",
+      "Edital nº 01/2026 — Equipe de acompanhamento (modalidade híbrida, presencial e on-line): Coordenação Geral (8 meses), Produção Executiva (8 meses), Produção Cultural (7 meses), Comunicação e Registro (7 meses), Administrativo / prestação de contas (8 meses) e Produtor de Logística (7 meses).",
+      "Edital nº 02/2026 — Instrutores das oficinas (presencial): Instrutor de Artes Visuais – barro e pintura (6 meses), Instrutor de Cenografia (6 meses), Instrutor de Artes Visuais – folhas e sementes (6 meses) e Instrutora de Teatro (6 meses).",
+      "Podem participar pessoas jurídicas com atividade compatível com a função. É preciso enviar o Cartão CNPJ, as certidões negativas federal, estadual, municipal e trabalhista (CNDT), a proposta de preços com valores, cronograma, validade, dados bancários do CNPJ e assinatura do representante legal, além de currículo que comprove experiência na área. Os critérios técnicos de cada função estão detalhados nos editais.",
+      "As propostas devem ser enviadas para emendaquintaldaspretas@gmail.com ou pelo formulário on-line, no prazo de 16 dias corridos a partir da publicação. Os valores de referência seguem o plano de trabalho aprovado (proposta nº 007874/2026), disponível no Transferegov.br, em Acesso Livre / Cotação Prévia de Preços.",
+      "Dúvidas: quintaldaspretas2015@gmail.com ou (31) 98283-7695.",
+      "Termo de Fomento/FUNARTE nº 057/2026 – Transferegov.br nº 999233 – Emenda Parlamentar nº 202643660021 – Fundação Nacional de Artes – FUNARTE/MinC."
+    ],
+    "galeria": [
+      {
+        "imagem": "assets/img/noticias/arte-da-terra-edital-pj.jpg",
+        "alt": "Card de divulgação: Edital de contratação PJ do projeto Arte da Terra — inscrições abertas"
+      }
+    ],
+    "botoes": [
+      {
+        "rotulo": "Enviar proposta pelo formulário",
+        "link": "https://forms.gle/N1VFATSade5GwWA3A"
+      },
+      {
+        "rotulo": "Edital 01/2026 — Equipe (PDF)",
+        "link": "assets/docs/arte-da-terra-edital-01-2026-equipe.pdf"
+      },
+      {
+        "rotulo": "Edital 02/2026 — Oficinas (PDF)",
+        "link": "assets/docs/arte-da-terra-edital-02-2026-oficinas.pdf"
+      }
+    ]
+  },
+  {
     "id": "edital-cotacao-previa-01-2026",
     "data": "2026-11-10",
     "titulo": "Edital de Cotação Prévia de Preços nº 01/2026 — Territórios do Axé",
